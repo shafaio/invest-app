@@ -20,28 +20,28 @@ const dumyInvestor = Array(5)
 <template>
   <h1 class="text-2xl font-bold text-blue-800 mb-6">Investment History</h1>
 
-  <section class="mt-4 relative z-0">
-    <div class="relative w-fit">
-      <input
-        type="search"
-        placeholder="Search..."
-        class="w-64 h-9 ps-10 pe-3 border border-blue-900 rounded-lg text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-300 shadow-sm transition duration-150"
-      />
-      <Search
-        class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5 pointer-events-none"
-      />
-    </div>
+  <div class="relative w-fit">
+    <input
+      type="search"
+      placeholder="Search..."
+      class="w-64 h-9 ps-10 pe-3 border border-blue-900 rounded-lg text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-300 shadow-sm transition duration-150"
+    />
+    <Search
+      class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5 pointer-events-none"
+    />
+  </div>
 
-    <div class="shadow-md mt-4">
-      <table class="min-w-full table-auto text-sm text-gray-800">
+  <div class="mt-8 overflow-x-auto">
+    <div class="min-w-[800px] sm:min-w-full shadow-md rounded-xl">
+      <table class="min-w-full table-fixed text-sm text-gray-800">
         <thead>
           <tr class="bg-blue-800 text-white text-left">
-            <th class="px-4 py-3 font-semibold">No.</th>
-            <th class="px-4 py-3 font-semibold">Date</th>
-            <th class="px-4 py-3 font-semibold">investor</th>
-            <th class="px-4 py-3 font-semibold">Type</th>
-            <th class="px-4 py-3 font-semibold">Amount</th>
-            <th class="px-4 py-3 font-semibold">Status</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">No.</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">Date</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">investor</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">Type</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">Amount</th>
+            <th class="px-4 py-3 font-semibold whitespace-nowrap">Status</th>
           </tr>
         </thead>
         <tbody>
@@ -70,5 +70,5 @@ const dumyInvestor = Array(5)
         </tbody>
       </table>
     </div>
-  </section>
+  </div>
 </template>

@@ -46,51 +46,53 @@ const dumyAccount = Array(5)
   </router-link>
 
   <section>
-    <div class="shadow-md mt-4">
-      <table class="min-w-full table-auto text-sm text-gray-800">
-        <thead>
-          <tr class="bg-blue-800 text-white text-left">
-            <th class="px-4 py-3 font-semibold">No.</th>
-            <th class="px-4 py-3 font-semibold">Date</th>
-            <th class="px-4 py-3 font-semibold">Investor</th>
-            <th class="px-4 py-3 font-semibold">Email</th>
-            <th class="px-4 py-3 font-semibold">Password</th>
-            <th class="px-4 py-3 font-semibold text-center">Action</th>
-          </tr>
-        </thead>
+    <div class="mt-8 overflow-x-auto">
+      <div class="min-w-[800px] sm:min-w-full shadow-md rounded-xl">
+        <table class="min-w-full table-auto text-sm text-gray-800">
+          <thead>
+            <tr class="bg-blue-800 text-white text-left">
+              <th class="px-4 py-3 font-semibold">No.</th>
+              <th class="px-4 py-3 font-semibold">Date</th>
+              <th class="px-4 py-3 font-semibold">Investor</th>
+              <th class="px-4 py-3 font-semibold">Email</th>
+              <th class="px-4 py-3 font-semibold">Password</th>
+              <th class="px-4 py-3 font-semibold text-center">Action</th>
+            </tr>
+          </thead>
 
-        <tbody>
-          <tr
-            v-for="(item, index) in dumyAccount"
-            :key="index"
-            class="odd:bg-slate-50 even:bg-white hover:bg-blue-50 transition-colors duration-150"
-          >
-            <td class="px-4 py-3">{{ index + 1 }}.</td>
-            <td class="px-4 py-3">{{ item.date }}</td>
-            <td class="px-4 py-3">{{ item.investor }}</td>
-            <td class="px-4 py-3">{{ item.email }}</td>
-            <td class="px-4 py-3">
-              {{ item.password }}
-            </td>
-            <td class="px-4 py-3">
-              <div class="flex flex-row-reverse justify-center gap-2">
-                <button
-                  class="bg-red-500 hover:bg-red-600 transition text-white rounded-lg p-2 cursor-pointer"
-                  @click="confirmDelete(index)"
-                >
-                  <Trash class="w-4 h-4" />
-                </button>
-                <router-link
-                  :to="`/admin/account/${index}/edit`"
-                  class="bg-yellow-500 hover:bg-yellow-600 transition text-white rounded-lg p-2 cursor-pointer"
-                >
-                  <Pencil class="w-4 h-4" />
-                </router-link>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+          <tbody>
+            <tr
+              v-for="(item, index) in dumyAccount"
+              :key="index"
+              class="odd:bg-slate-50 even:bg-white hover:bg-blue-50 transition-colors duration-150"
+            >
+              <td class="px-4 py-3">{{ index + 1 }}.</td>
+              <td class="px-4 py-3">{{ item.date }}</td>
+              <td class="px-4 py-3">{{ item.investor }}</td>
+              <td class="px-4 py-3">{{ item.email }}</td>
+              <td class="px-4 py-3">
+                {{ item.password }}
+              </td>
+              <td class="px-4 py-3">
+                <div class="flex flex-row-reverse justify-center gap-2">
+                  <button
+                    class="bg-red-500 hover:bg-red-600 transition text-white rounded-lg p-2 cursor-pointer"
+                    @click="confirmDelete(index)"
+                  >
+                    <Trash class="w-4 h-4" />
+                  </button>
+                  <router-link
+                    :to="`/admin/account/${index}/edit`"
+                    class="bg-yellow-500 hover:bg-yellow-600 transition text-white rounded-lg p-2 cursor-pointer"
+                  >
+                    <Pencil class="w-4 h-4" />
+                  </router-link>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 

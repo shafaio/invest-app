@@ -4,7 +4,6 @@
   </h1>
 
   <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
-    <!-- Card Info Rekening -->
     <div>
       <div class="bg-slate-100 rounded-2xl shadow-sm p-6">
         <h2 class="text-xl font-bold text-blue-800 mb-2">Bank Account BCA</h2>
@@ -12,7 +11,6 @@
         <p class="text-sm text-gray-600">Amde Advisor</p>
       </div>
 
-      <!-- Form Investment -->
       <form
         class="space-y-4 mt-6 bg-white p-6 rounded-2xl shadow-sm border border-slate-200"
       >

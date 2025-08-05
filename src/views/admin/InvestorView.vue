@@ -58,12 +58,14 @@ const selectStatus = (index, status) => {
 
   <section>
     <div class="shadow-md">
-      <table class="min-w-full table-auto text-sm text-gray-800">
+      <table
+        class="min-w-full table-auto text-sm text-gray-800 overflow-x-auto"
+      >
         <thead>
           <tr class="bg-blue-800 text-white text-left">
             <th class="px-4 py-3 font-semibold">No.</th>
-            <th class="px-4 py-3 font-semibold">Date</th>
-            <th class="px-4 py-3 font-semibold">Investor</th>
+            <th class="px-4 py-3 font-semibold max-md:min-w-[160px]">Date</th>
+            <th class="px-4 py-3 font-semibold max-md:min-w-[200px]">Investor</th>
             <th class="px-4 py-3 font-semibold">Amount</th>
             <th class="px-4 py-3 font-semibold">Payment Proof</th>
             <th class="px-4 py-3 font-semibold">Status</th>
